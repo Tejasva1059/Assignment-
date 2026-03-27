@@ -1,0 +1,59 @@
+/* Step 04 optional CSS for Exclusive Videos section */
+.pv-exclusive-videos {
+  background: #fff1f7;
+  border-top: 1px solid #f0d7e1;
+  border-bottom: 1px solid #f0d7e1;
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+
+.pv-exclusive-videos .pv-section-title {
+  margin: 0;
+  color: #1f1720;
+}
+
+.pv-exclusive-videos .pv-watch-link {
+  color: #c3134f;
+  font-weight: 600;
+}
+
+.pv-exclusive-videos .eael-entry-wrapper,
+.pv-exclusive-videos .elementor-post {
+  background: #fff;
+  border: 1px solid #f0d7e1;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 10px 24px rgba(216, 27, 96, 0.08);
+}
+
+.pv-exclusive-videos .eael-entry-media img,
+.pv-exclusive-videos .elementor-post__thumbnail img {
+  transition: transform 0.3s ease;
+}
+
+.pv-exclusive-videos .eael-entry-wrapper:hover .eael-entry-media img,
+.pv-exclusive-videos .elementor-post:hover .elementor-post__thumbnail img {
+  transform: scale(1.03);
+}
+
+.pv-exclusive-videos .eael-entry-title a,
+.pv-exclusive-videos .elementor-post__title a {
+  color: #1f1720;
+}
+
+.pv-exclusive-videos .eael-entry-title a:hover,
+.pv-exclusive-videos .elementor-post__title a:hover {
+  color: #c3134f;
+}
+
+.pv-exclusive-videos .eael-entry-meta,
+.pv-exclusive-videos .elementor-post__meta-data {
+  color: #6f6470;
+}
+
+@media (max-width: 767px) {
+  .pv-exclusive-videos {
+    padding-top: 32px;
+    padding-bottom: 32px;
+  }
+}

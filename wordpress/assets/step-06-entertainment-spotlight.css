@@ -1,0 +1,73 @@
+/* Step 06 optional CSS for Entertainment Spotlight section */
+.pv-entertainment-spotlight {
+  background: #fff1f7;
+  border-top: 1px solid #f0d7e1;
+  border-bottom: 1px solid #f0d7e1;
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+
+.pv-entertainment-spotlight .pv-section-title {
+  margin: 0;
+  color: #1f1720;
+}
+
+.pv-entertainment-spotlight .pv-see-more {
+  color: #c3134f;
+  font-weight: 600;
+}
+
+.pv-ent-block {
+  background: #fff;
+  border: 1px solid #f0d7e1;
+  border-top: 4px solid;
+  border-radius: 12px;
+  padding: 12px;
+}
+
+.pv-ent-block h3 {
+  margin: 0 0 10px;
+  color: #1f1720;
+  font-size: 22px;
+}
+
+.pv-ent-block .pv-mini-link {
+  display: block;
+  color: #2f2232;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 10px 0;
+  border-top: 1px dashed #ebd8e1;
+}
+
+.pv-ent-block .pv-mini-link:first-of-type {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.pv-ent-block .pv-mini-link:hover {
+  color: #c3134f;
+}
+
+.pv-ent-bollywood {
+  border-top-color: #d81b60;
+}
+
+.pv-ent-hollywood {
+  border-top-color: #f57c00;
+}
+
+.pv-ent-tv {
+  border-top-color: #00897b;
+}
+
+.pv-ent-south {
+  border-top-color: #5e35b1;
+}
+
+@media (max-width: 767px) {
+  .pv-entertainment-spotlight {
+    padding-top: 32px;
+    padding-bottom: 32px;
+  }
+}

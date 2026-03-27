@@ -1,0 +1,68 @@
+/* Step 10 optional CSS for footer */
+.pv-site-footer {
+  margin-top: 24px;
+  background: #1a101b;
+  color: #f6edf3;
+  border-top: 1px solid #3a2535;
+}
+
+.pv-site-footer .pv-footer-inner {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 24px 0;
+}
+
+.pv-site-footer .pv-footer-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.pv-site-footer .pv-footer-links,
+.pv-site-footer .pv-social-links {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.pv-site-footer .pv-footer-links a {
+  color: #f8d5e6;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.pv-site-footer .pv-footer-links a:hover {
+  color: #ffffff;
+}
+
+.pv-site-footer .pv-social-links a {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 1px solid #8f5f77;
+  color: #f8d5e6;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.pv-site-footer .pv-social-links a:hover {
+  background: #c3134f;
+  border-color: #c3134f;
+  color: #ffffff;
+}
+
+@media (max-width: 767px) {
+  .pv-site-footer .pv-footer-row {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .pv-site-footer .pv-footer-links,
+  .pv-site-footer .pv-social-links {
+    justify-content: center;
+  }
+}

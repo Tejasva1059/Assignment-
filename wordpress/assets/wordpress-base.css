@@ -1,0 +1,21 @@
+/* Step 01 base design tokens for Appearance > Customize > Additional CSS */
+:root {
+  --pv-brand: #e91e63;
+  --pv-brand-dark: #c3134f;
+  --pv-ink: #1f1720;
+  --pv-muted: #6f6470;
+  --pv-line: #f0d7e1;
+  --pv-bg-soft: #fff1f7;
+}
+
+body {
+  color: var(--pv-ink);
+}
+
+a {
+  color: inherit;
+}
+
+a:hover {
+  color: var(--pv-brand-dark);
+}

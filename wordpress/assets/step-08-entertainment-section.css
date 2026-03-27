@@ -1,0 +1,59 @@
+/* Step 08 optional CSS for Entertainment section */
+.pv-entertainment-section {
+  background: #fff1f7;
+  border-top: 1px solid #f0d7e1;
+  border-bottom: 1px solid #f0d7e1;
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+
+.pv-entertainment-section .pv-section-title {
+  margin: 0;
+  color: #1f1720;
+}
+
+.pv-entertainment-section .pv-explore-link {
+  color: #c3134f;
+  font-weight: 600;
+}
+
+.pv-entertainment-section .eael-entry-wrapper,
+.pv-entertainment-section .elementor-post {
+  background: #fff;
+  border: 1px solid #f0d7e1;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 8px 22px rgba(216, 27, 96, 0.07);
+}
+
+.pv-entertainment-section .eael-entry-title a,
+.pv-entertainment-section .elementor-post__title a {
+  color: #1f1720;
+}
+
+.pv-entertainment-section .eael-entry-title a:hover,
+.pv-entertainment-section .elementor-post__title a:hover {
+  color: #c3134f;
+}
+
+.pv-entertainment-section .eael-entry-meta,
+.pv-entertainment-section .elementor-post__meta-data {
+  color: #6f6470;
+}
+
+.pv-entertainment-section .eael-entry-media img,
+.pv-entertainment-section .elementor-post__thumbnail img {
+  transition: transform 0.3s ease;
+}
+
+.pv-entertainment-section .eael-entry-wrapper:hover .eael-entry-media img,
+.pv-entertainment-section .elementor-post:hover .elementor-post__thumbnail img {
+  transform: scale(1.03);
+}
+
+@media (max-width: 767px) {
+  .pv-entertainment-section {
+    padding-top: 32px;
+    padding-bottom: 32px;
+  }
+}

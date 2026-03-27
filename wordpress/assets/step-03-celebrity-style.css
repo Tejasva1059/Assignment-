@@ -1,0 +1,56 @@
+/* Step 03 optional section polish CSS */
+.pv-celebrity-style {
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+
+.pv-celebrity-style .pv-section-title {
+  color: #1f1720;
+  margin: 0;
+}
+
+.pv-celebrity-style .pv-view-all {
+  color: #c3134f;
+  font-weight: 600;
+}
+
+.pv-celebrity-style .eael-entry-wrapper,
+.pv-celebrity-style .elementor-post {
+  background: #fff;
+  border: 1px solid #f0d7e1;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 10px 26px rgba(216, 27, 96, 0.08);
+}
+
+.pv-celebrity-style .eael-grid-post .eael-entry-title a,
+.pv-celebrity-style .elementor-post__title a {
+  color: #1f1720;
+}
+
+.pv-celebrity-style .eael-grid-post .eael-entry-title a:hover,
+.pv-celebrity-style .elementor-post__title a:hover {
+  color: #c3134f;
+}
+
+.pv-celebrity-style .eael-entry-meta,
+.pv-celebrity-style .elementor-post__meta-data {
+  color: #6f6470;
+}
+
+.pv-celebrity-style .eael-entry-media img,
+.pv-celebrity-style .elementor-post__thumbnail img {
+  transition: transform 0.3s ease;
+}
+
+.pv-celebrity-style .eael-entry-wrapper:hover .eael-entry-media img,
+.pv-celebrity-style .elementor-post:hover .elementor-post__thumbnail img {
+  transform: scale(1.03);
+}
+
+@media (max-width: 767px) {
+  .pv-celebrity-style {
+    padding-top: 32px;
+    padding-bottom: 32px;
+  }
+}

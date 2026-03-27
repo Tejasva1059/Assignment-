@@ -1,0 +1,61 @@
+/* Step 05 optional CSS for Movie Reviews section */
+.pv-movie-reviews {
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+
+.pv-movie-reviews .pv-section-title {
+  margin: 0;
+  color: #1f1720;
+}
+
+.pv-movie-reviews .pv-read-link {
+  color: #c3134f;
+  font-weight: 600;
+}
+
+.pv-movie-reviews .eael-entry-wrapper,
+.pv-movie-reviews .elementor-post {
+  background: #fff;
+  border: 1px solid #f0d7e1;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 8px 22px rgba(216, 27, 96, 0.07);
+}
+
+.pv-movie-reviews .eael-entry-title a,
+.pv-movie-reviews .elementor-post__title a {
+  color: #1f1720;
+}
+
+.pv-movie-reviews .eael-entry-title a:hover,
+.pv-movie-reviews .elementor-post__title a:hover {
+  color: #c3134f;
+}
+
+.pv-movie-reviews .eael-entry-meta,
+.pv-movie-reviews .elementor-post__meta-data,
+.pv-movie-reviews .eael-entry-content,
+.pv-movie-reviews .elementor-post__excerpt {
+  color: #6f6470;
+}
+
+/* Optional badge class if you manually add rating text in title/excerpt */
+.pv-rating-pill {
+  display: inline-block;
+  background: #1f1720;
+  color: #fff;
+  border-radius: 999px;
+  font-size: 12px;
+  line-height: 1;
+  padding: 5px 8px;
+  margin-right: 6px;
+  vertical-align: middle;
+}
+
+@media (max-width: 767px) {
+  .pv-movie-reviews {
+    padding-top: 32px;
+    padding-bottom: 32px;
+  }
+}
